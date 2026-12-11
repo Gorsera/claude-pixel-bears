@@ -1,0 +1,12 @@
+{
+  "name": "pixel-bears",
+  "description": "A pixel-art bear theme for Claude Code",
+  "owner": { "name": "Gorsera" },
+  "plugins": [
+    {
+      "name": "pixel-bears",
+      "source": "./",
+      "description": "A pixel-art bear theme for Claude Code"
+    }
+  ]
+}

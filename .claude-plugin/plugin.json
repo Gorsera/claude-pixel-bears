@@ -1,0 +1,7 @@
+{
+  "name": "pixel-bears",
+  "version": "1.0.0",
+  "description": "A pixel-art bear theme for Claude Code: honey and bees in light mode, a campfire and sleeping bears in dark mode.",
+  "author": { "name": "Gorsera" },
+  "repository": "https://github.com/Gorsera/claude-pixel-bears"
+}
